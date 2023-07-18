@@ -5,8 +5,8 @@
   "author": "Tom Nagle",
   "license": "MIT",
   "scripts": {
-    "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
-    "build": "tsc"
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/app.ts",
+    "build": "node init && tsc"
   },
   "dependencies": {
     "bcrypt": "^5.0.1",
@@ -19,6 +19,7 @@
     "lodash": "^4.17.21",
     "mongoose": "^6.0.11",
     "nanoid": "^3.1.30",
+    "node-fetch": "^3.3.2",
     "pino": "^7.0.2",
     "pino-pretty": "^7.1.0",
     "prom-client": "^14.0.0",
