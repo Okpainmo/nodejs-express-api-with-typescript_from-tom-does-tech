@@ -5,8 +5,8 @@
   "author": "Tom Nagle",
   "license": "MIT",
   "scripts": {
-    "dev": "node init && ts-node-dev --respawn --transpile-only src/app.ts",
-    "build": "node init && tsc"
+    "dev": "node initiate && ts-node-dev --respawn --transpile-only src/app.ts",
+    "build": "node initiate && tsc"
   },
   "dependencies": {
     "bcrypt": "^5.0.1",
